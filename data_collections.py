@@ -24,7 +24,7 @@ print(f"Katrs otrais skaitlis: {katrs_otrais}")
 
 studenti = {"Anna": 85, "Jānis": 72, "Līga": 95}
 print(f"Vecais saraksts: {studenti}")
-studenti["Oskars"] = 92
+studenti["Oskars"] = 78
 studenti["Jānis"] = 85
 print(f"Jaunais saraksts: {studenti}")
 print("\nStudentu saraksts:")
@@ -37,3 +37,16 @@ for vards, atzime in studenti.items():
         augstaka_atzime = atzime
         labakais_students = vards
 print(f"\n Students ar augstāko atzīmi ir {labakais_students} {augstaka_atzime}")
+visi_studenti = [{"name": "Anna", "grade": 85},
+                 {"name": "Jānis", "grade": 85},
+                 {"name": "Līga", "grade": 95},
+                 {"name": "Oskars", "grade": 78}]
+studenti_80 = []
+for students in visi_studenti:
+    if students["grade"] >= 80:
+        studenti_80.append(students)
+print("Studenti ar atzīmi >= 80")
+for indekss, students in enumerate(studenti_80, 1):
+    vards = students["name"]
+    atzime = students["grade"]
+    print(f"{indekss}. {vards} - {atzime}")
